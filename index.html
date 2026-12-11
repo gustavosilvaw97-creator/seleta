@@ -294,7 +294,21 @@ header.top nav a:hover{background:rgba(255,255,255,.1)}
     <div class="box"><h3>Está incluso</h3><ul id="li1"></ul></div>
     <div class="box o"><h3>Não está incluso</h3><ul id="li2"></ul></div>
   </div>
-  <div class="att"><b>Atenção.</b> Forro de PVC madeirado, revestimento em pedra, portas, portão, vidros, paisagismo e pintura ficam por conta da obra e não entram no valor da fachada.</div>
+  <style>
+  .preco{margin-top:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 30px;align-items:center;padding:clamp(22px,4vw,36px);border-radius:22px;background:linear-gradient(135deg,#0d3a22,#0a2416);border:1px solid rgba(255,204,0,.35);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  @media(max-width:700px){.preco{grid-template-columns:minmax(0,1fr)}}
+  .preco small{display:block;color:var(--olli);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+  .preco p{margin:0;color:#cfe0d5;font-size:15px;max-width:52ch}
+  .preco .v{font-size:clamp(38px,6vw,64px);font-weight:800;color:#fff;line-height:1;white-space:nowrap}
+  .preco .v span{font-size:.45em;color:var(--olli);margin-right:6px;vertical-align:.55em}
+  .preco .c{grid-column:1/-1;font-size:14px;color:#9fb8a8;border-top:1px solid rgba(255,255,255,.1);padding-top:14px}
+  </style>
+  <div class="preco">
+    <div><small>Investimento</small><p>Fachada completa em comunicação visual: ACM verde, painel em ACM branco vazado com as logos Seleta e De Heus, letras "Centro de Distribuição" e perfil de LED.</p></div>
+    <div class="v"><span>R$</span>62.400,00</div>
+    <div class="c">Condições de pagamento e prazo de entrega a combinar com a Oficina OLLI.</div>
+  </div>
+  <div class="att"><b>Atenção.</b> Forro de PVC madeirado, revestimento em pedra, portas, portão, vidros, paisagismo e pintura ficam por conta da obra e não entram neste valor.</div>
   <p class="note">Imagens ilustrativas. Cores e acabamentos finais seguem o projeto aprovado.</p>
 </div></section>
 
